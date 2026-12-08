@@ -173,7 +173,7 @@ export const projects: Project[] = [
       "2.2 s median latency",
     ],
     stack: ["Gemini Live API", "FastAPI", "Lyzr Agent Studio", "BAND.ai", "SSE"],
-    repo: "https://github.com/Gedipudidarshani/RESQ-4.0-",
+    repo: "https://github.com/Gedipudidarshani/RESQ-4.0",
   },
   {
     id: "cardiac-mri-cds",
@@ -185,7 +185,7 @@ export const projects: Project[] = [
       "Combines MobileNetV2 cardiac MRI classification with Grad-CAM & Integrated Gradients saliency heatmaps backed by Flask, IBM Db2, and IBM Cloud Object Storage; presented live at IBM ISDL Bengaluru.",
     metrics: ["< 2 seconds inference + saliency per scan"],
     stack: ["TensorFlow", "Keras", "Grad-CAM", "Flask", "IBM Db2", "IBM Cloud"],
-    repo: "https://github.com/Gedipudidarshani/AI-Powered-Heart-MRI-Classification-for-Clinical-Decision-Support-1",
+    repo: "https://github.com/Gedipudidarshani/AI-Powered-Heart-MRI-Classification-for-Clinical-Decision-Support-1-",
   },
   {
     id: "endoscan-vlm",
@@ -197,7 +197,7 @@ export const projects: Project[] = [
       "Multimodal Vision-Language Model fusing Vision Transformer (ViT) imaging encoders with BioClinicalBERT clinical text embeddings for non-invasive endometriosis screening.",
     metrics: ["92.5% Accuracy", "93.8% Sensitivity", "91.2% Specificity"],
     stack: ["PyTorch", "Vision Transformers (ViT)", "BioClinicalBERT"],
-    repo: "https://github.com/Gedipudidarshani",
+    repo: "https://github.com/Gedipudidarshani/EndoScan-VLM",
   },
   {
     id: "kisannetra",
@@ -209,7 +209,7 @@ export const projects: Project[] = [
       "Edge-AI paddy disease and pest detection system built with quantized ONNX MobileNetV3 models paired with ESP32 MicroPython, LoRa mesh networking, and soil telemetry.",
     metrics: ["94.98% pest detection accuracy", "5.8 MB lightweight ONNX footprint"],
     stack: ["ONNX", "MobileNetV3", "ESP32 MicroPython", "LoRa"],
-    repo: "https://github.com/Gedipudidarshani",
+    repo: "https://github.com/Gedipudidarshani/KisanNetra",
   },
   {
     id: "ringtrace",
@@ -221,7 +221,7 @@ export const projects: Project[] = [
       "Adversarial Prosecutor vs. Defender multi-agent compliance workflow featuring 5D deterministic evidence stress-testing to eliminate LLM hallucinations.",
     metrics: ["100% rejection of fabricated citations"],
     stack: ["Multi-Agent LLMs", "Graph Tracing", "Python", "FastAPI"],
-    repo: "https://github.com/Gedipudidarshani",
+    repo: "https://github.com/Gedipudidarshani/ring-trace",
   },
 ];
 
